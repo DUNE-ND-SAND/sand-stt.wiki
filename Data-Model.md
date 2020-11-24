@@ -25,11 +25,7 @@ The hit struct represent the segment along which a particle's energy deposit occ
 
 **Digit**
 
-The digit represents (or at least should) the real response of the straw tube. It has a many-to-one relation with the hit. Hits produced by the same particle on the same sensible detector are *merged*. All the hits produced by the same particle in the same sansible detector are time ordered. 
-
-* The space position of the digit is the mean point of the segment joining the start point of the first hit with the end point of the last hit. 
-* The time of the digit is the time of the start point of the first hit. 
-* The energy deposit is the sum of the energy deposits of the hits.
+The digit represents the response of the straw tube. It has a many-to-one relation with the hit. 
 
 | Type | Name | Description |
 | ------ | ------ | ------ |
