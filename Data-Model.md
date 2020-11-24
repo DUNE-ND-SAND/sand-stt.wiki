@@ -41,7 +41,7 @@ The digit represents the response of the straw tube. It has a many-to-one relati
 
 **Track**
 
-All digits produced by the same particle are grouped and fitted. No pattern recognition is used; the grouping is performed exploting MC truth information. The track model is a circle in the Y-Z plane and straight line in the rho-X plane as suggested [here](http://www2.fisica.unimi.it/andreazz/AA_TrackingSystems.pdf). Two variables (`ret_cr` and `ret_ln` for circular and linear fit respectively) provide the return value of the function preforming the fit. A good fit has occured if `ret_cr==0 && ret_ln==0`. A rough measurement of the quality of the fits can be checked from the variables: `chi2_cr` and `chi2_ln`. The circular fit provides:
+The track model is a circle in the Y-Z plane and straight line in the rho-X plane as suggested [here](http://www2.fisica.unimi.it/andreazz/AA_TrackingSystems.pdf). Two variables (`ret_cr` and `ret_ln` for circular and linear fit respectively) provide the return value of the function preforming the fit. A good fit has occured if `ret_cr==0 && ret_ln==0`. A rough measurement of the quality of the fits can be checked from the variables: `chi2_cr` and `chi2_ln`. The circular fit provides:
 
 * The coordinates of the center of the circle: `yc`, `zc`
 * The radius of the circle: `r`
