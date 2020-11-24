@@ -82,7 +82,7 @@ The linear fit provides:
 
 ***EM Calorimeter***
 ------------------------------------------------
-The calorimeter geometry is based on the instruction provided by KLOE people through two files: [udigic.kloe](uploads/e09fbb27918ed093adc125f131061050/udigic.kloe) [udcalg.kloe](uploads/affea6bb3801cd8ebf709ac059e83157/udcalg.kloe). The barrel is composed by 24 modules with trapeziod cross section. The endcaps are tubes. Both are composed by alternating scintillator and lead layers.
+The calorimeter geometry is based on the instruction provided by KLOE people. The barrel is composed by 24 modules with trapeziod cross section. The endcaps are tubes. Both are composed by alternating scintillator and lead layers.
 
 **Cell**
 
