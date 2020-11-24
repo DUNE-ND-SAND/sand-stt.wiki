@@ -180,5 +180,3 @@ The cluster is a set of cell grouped on the basis track that produced them. It h
 | double | pznureco | Reconstructed z component of the neutrino momentum |
 | std::vector<particle> | particles | Vector of particles produced in the neutrino interaction |
 
-
-![struct](uploads/e81fcd7ec1ca30e65ff634461a2a3192/struct.png)
